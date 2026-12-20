@@ -1,6 +1,8 @@
 # Author-verified Pytorch Reimplementation of Learning-based Video Motion Magnification (ECCV 2018)
 ### [Paper](https://www.ecva.net/papers/eccv_2018/papers_ECCV/papers/Tae-Hyun_Oh_Learning-based_Video_Motion_ECCV_2018_paper.pdf)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE) · [Original changes by mdbro in this fork](LICENSE.mdbro) · [Upstream MIT license](LICENSE)
+
 ## Acknowledgement
 Thank you to [Tae-Hyun Oh](https://ami.postech.ac.kr/members/tae-hyun-oh), a professor at the Postech AMI Lab. and the first author of the Learning-based Video Motion Magnification paper, for validating this PyTorch reimplementation.
 
