@@ -91,3 +91,12 @@ To utilize the evaluation dataset, please refer to [this page](https://github.co
       booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
       year={2018}
     }
+
+## License
+
+The upstream PyTorch implementation retains the [MIT license](LICENSE) and
+the original 12dmodel copyright notice. [Upstream's licensing statement](https://github.com/kaist-ami/Deep-Motion-Mag-Pytorch/blob/c9c810d7bd41c7d67c9c4e225e4f853469dd6556/README.md#license)
+leaves pretrained models, datasets and other third-party assets under their own terms.
+
+[MITNC-1.0](LICENSE.mdbro) covers only original changes owned by mdbro and
+specific to this fork, starting with this notice.
